@@ -1,0 +1,1 @@
+pip install fastapi uvicorn sqlalchemy pydantic-settings python-dotenv PyJWT python-multipart "passlib[bcrypt]" bcrypt==4.0.1
